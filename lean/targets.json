@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-005314-C5CF-SubsetSumAvoidanceAsymptoticAlongEvenNonmultiplesOfThree",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "efd1c1f34a5661c6048d22521ac42547800dd7b651c4dd222e138098840a0ece",
+      "source": {
+        "revision": "8283d63113480f82c44c6b0e444929160922b69f",
+        "path": "README.md",
+        "sha256": "572d94fc6c78628bb5f0d693105014751798fda2fd674574701a8886853bae2d",
+        "authors": [
+          "Principia Math"
+        ],
+        "locator": "Corollary 2, PDF p. 1, specialized to multiplier two and interval scale twice the problem parameter. See the proof and Remark 6 on PDF p. 3 for the divisibility requirement.",
+        "prior_credit": "Principia Math credits Basile Beyer de Ryke with formulating the inverse zero-sum question. The stated asymptotic follows from their Corollary 2 using multiplier two and the congruence obstruction from multiples of three."
+      },
+      "reading": {
+        "en": {
+          "statement": "For fixed $c>0$ and each positive integer $n$, let $f_c(n)$ be the maximum of $|A|$ over all sets $A\\subseteq\\{1,\\ldots,\\lfloor cn\\rfloor\\}$ such that $\\sum_{a\\in B}a\\ne n$ for every subset $B\\subseteq A$.\n\nAlong this subsequence the normalized maximum satisfies\n$$\\lim_{\\substack{n\\to\\infty\\\\ 2\\mid n,\\ 3\\nmid n}}\\frac{f_c(n)}{n}=\\frac{c}{3}.$$",
+          "title": "Asymptotic maximum for avoiding a prescribed subset sum along even nonmultiples of three",
+          "value": "The limit identifies the leading coefficient on a specified subsequence within the irregular range."
+        },
+        "zh": {
+          "statement": "固定 $c>0$。对每个正整数 $n$，令 $f_c(n)$ 为所有满足下列条件的集合 $A$ 的基数最大值。$A\\subseteq\\{1,\\ldots,\\lfloor cn\\rfloor\\}$，且对每个子集 $B\\subseteq A$ 都有 $\\sum_{a\\in B}a\\ne n$。\n\n沿该子序列，归一化后的最大基数满足\n$$\\lim_{\\substack{n\\to\\infty\\\\ 2\\mid n,\\ 3\\nmid n}}\\frac{f_c(n)}{n}=\\frac{c}{3}.$$",
+          "title": "目标为不被三整除的偶数时，避开指定子集和的最大基数渐近式",
+          "value": "该极限确定了不规则参数范围内一条指定子序列的渐近主项。"
+        }
+      }
+    }
+  }
 }
